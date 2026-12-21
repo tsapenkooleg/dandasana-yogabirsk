@@ -1,0 +1,20 @@
+{
+ "wheel": {
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  },
+  "nativeInputBothDirections": true,
+  "entry": "scenes/scene-02/index.html via file:// offline",
+  "pageErrors": []
+ },
+ "touch": {
+  "viewport": {
+   "width": 390,
+   "height": 844
+  },
+  "nativeInputBothDirections": true,
+  "entry": "scenes/scene-02/index.html via file:// offline",
+  "pageErrors": []
+ }
+}

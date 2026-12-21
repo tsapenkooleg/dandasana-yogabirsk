@@ -1,0 +1,744 @@
+{
+ "chrome": "159.0.8154.107",
+ "errors": [],
+ "results": [
+  {
+   "mode": "desktop",
+   "viewport": [
+    1440,
+    900
+   ],
+   "originalFirstPixelMatch": true,
+   "reversePixelMatch": true,
+   "cameraFrozen": true,
+   "networkOutsideDemo": 0,
+   "states": {
+    "start": {
+     "camera": 0,
+     "sand": "whole",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      1440,
+      1440
+     ],
+     "loaded": true,
+     "photosize": [
+      730,
+      972
+     ],
+     "mask": true,
+     "cardBottom": 710.5840454101562
+    },
+    "hold": {
+     "camera": 1,
+     "sand": "gone",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      1440,
+      1440
+     ],
+     "loaded": true,
+     "photosize": [
+      730,
+      972
+     ],
+     "mask": true,
+     "cardBottom": 710.5840454101562
+    },
+    "intro": {
+     "camera": 1,
+     "sand": "gone",
+     "p": [
+      1,
+      1,
+      0.82268,
+      0,
+      0
+     ],
+     "layout": [
+      1440,
+      1440
+     ],
+     "loaded": true,
+     "photosize": [
+      730,
+      972
+     ],
+     "mask": true,
+     "cardBottom": 710.5840454101562
+    },
+    "end": {
+     "camera": 1,
+     "sand": "gone",
+     "p": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "layout": [
+      1440,
+      1440
+     ],
+     "loaded": true,
+     "photosize": [
+      730,
+      972
+     ],
+     "mask": true,
+     "cardBottom": 710.5840454101562
+    },
+    "reverse": {
+     "camera": 0,
+     "sand": "whole",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      1440,
+      1440
+     ],
+     "loaded": true,
+     "photosize": [
+      730,
+      972
+     ],
+     "mask": true,
+     "cardBottom": 710.5840454101562
+    }
+   }
+  },
+  {
+   "mode": "mobile",
+   "viewport": [
+    390,
+    844
+   ],
+   "originalFirstPixelMatch": true,
+   "reversePixelMatch": true,
+   "cameraFrozen": true,
+   "networkOutsideDemo": 0,
+   "states": {
+    "start": {
+     "camera": 0,
+     "sand": "whole",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      390,
+      390
+     ],
+     "loaded": true,
+     "photosize": [
+      418,
+      557
+     ],
+     "mask": true,
+     "cardBottom": 806.03125
+    },
+    "hold": {
+     "camera": 1,
+     "sand": "gone",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      390,
+      390
+     ],
+     "loaded": true,
+     "photosize": [
+      418,
+      557
+     ],
+     "mask": true,
+     "cardBottom": 806.03125
+    },
+    "intro": {
+     "camera": 1,
+     "sand": "gone",
+     "p": [
+      1,
+      1,
+      0.82254,
+      0,
+      0
+     ],
+     "layout": [
+      390,
+      390
+     ],
+     "loaded": true,
+     "photosize": [
+      418,
+      557
+     ],
+     "mask": true,
+     "cardBottom": 806.03125
+    },
+    "end": {
+     "camera": 1,
+     "sand": "gone",
+     "p": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "layout": [
+      390,
+      390
+     ],
+     "loaded": true,
+     "photosize": [
+      418,
+      557
+     ],
+     "mask": true,
+     "cardBottom": 806.03125
+    },
+    "reverse": {
+     "camera": 0,
+     "sand": "whole",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      390,
+      390
+     ],
+     "loaded": true,
+     "photosize": [
+      418,
+      557
+     ],
+     "mask": true,
+     "cardBottom": 806.03125
+    }
+   }
+  },
+  {
+   "mode": "reduced",
+   "viewport": [
+    390,
+    844
+   ],
+   "originalFirstPixelMatch": true,
+   "reversePixelMatch": true,
+   "cameraFrozen": true,
+   "networkOutsideDemo": 0,
+   "states": {
+    "start": {
+     "camera": 0,
+     "sand": "whole",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      390,
+      390
+     ],
+     "loaded": true,
+     "photosize": [
+      418,
+      557
+     ],
+     "mask": true,
+     "cardBottom": 806.03125
+    },
+    "hold": {
+     "camera": 0,
+     "sand": "whole",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      390,
+      390
+     ],
+     "loaded": true,
+     "photosize": [
+      418,
+      557
+     ],
+     "mask": true,
+     "cardBottom": 806.03125
+    },
+    "intro": {
+     "camera": 0,
+     "sand": "whole",
+     "p": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "layout": [
+      390,
+      390
+     ],
+     "loaded": true,
+     "photosize": [
+      418,
+      557
+     ],
+     "mask": true,
+     "cardBottom": 806.03125
+    },
+    "end": {
+     "camera": 0,
+     "sand": "whole",
+     "p": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "layout": [
+      390,
+      390
+     ],
+     "loaded": true,
+     "photosize": [
+      418,
+      557
+     ],
+     "mask": true,
+     "cardBottom": 806.03125
+    },
+    "reverse": {
+     "camera": 0,
+     "sand": "whole",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      390,
+      390
+     ],
+     "loaded": true,
+     "photosize": [
+      418,
+      557
+     ],
+     "mask": true,
+     "cardBottom": 806.03125
+    }
+   }
+  },
+  {
+   "mode": "offline",
+   "viewport": [
+    1280,
+    720
+   ],
+   "originalFirstPixelMatch": true,
+   "reversePixelMatch": true,
+   "cameraFrozen": true,
+   "networkOutsideDemo": 0,
+   "states": {
+    "start": {
+     "camera": 0,
+     "sand": "whole",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      1280,
+      1280
+     ],
+     "loaded": true,
+     "photosize": [
+      584,
+      778
+     ],
+     "mask": true,
+     "cardBottom": 589.4484252929688
+    },
+    "hold": {
+     "camera": 1,
+     "sand": "gone",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      1280,
+      1280
+     ],
+     "loaded": true,
+     "photosize": [
+      584,
+      778
+     ],
+     "mask": true,
+     "cardBottom": 589.4484252929688
+    },
+    "intro": {
+     "camera": 1,
+     "sand": "gone",
+     "p": [
+      1,
+      1,
+      0.82188,
+      0,
+      0
+     ],
+     "layout": [
+      1280,
+      1280
+     ],
+     "loaded": true,
+     "photosize": [
+      584,
+      778
+     ],
+     "mask": true,
+     "cardBottom": 589.4484252929688
+    },
+    "end": {
+     "camera": 1,
+     "sand": "gone",
+     "p": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "layout": [
+      1280,
+      1280
+     ],
+     "loaded": true,
+     "photosize": [
+      584,
+      778
+     ],
+     "mask": true,
+     "cardBottom": 589.4484252929688
+    },
+    "reverse": {
+     "camera": 0,
+     "sand": "whole",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      1280,
+      1280
+     ],
+     "loaded": true,
+     "photosize": [
+      584,
+      778
+     ],
+     "mask": true,
+     "cardBottom": 589.4484252929688
+    }
+   }
+  },
+  {
+   "mode": "narrow",
+   "viewport": [
+    320,
+    568
+   ],
+   "originalFirstPixelMatch": true,
+   "reversePixelMatch": true,
+   "cameraFrozen": true,
+   "networkOutsideDemo": 0,
+   "states": {
+    "start": {
+     "camera": 0,
+     "sand": "whole",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      320,
+      320
+     ],
+     "loaded": true,
+     "photosize": [
+      282,
+      375
+     ],
+     "mask": true,
+     "cardBottom": 542.453125
+    },
+    "hold": {
+     "camera": 1,
+     "sand": "gone",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      320,
+      320
+     ],
+     "loaded": true,
+     "photosize": [
+      282,
+      375
+     ],
+     "mask": true,
+     "cardBottom": 542.453125
+    },
+    "intro": {
+     "camera": 1,
+     "sand": "gone",
+     "p": [
+      1,
+      1,
+      0.82329,
+      0,
+      0
+     ],
+     "layout": [
+      320,
+      320
+     ],
+     "loaded": true,
+     "photosize": [
+      282,
+      375
+     ],
+     "mask": true,
+     "cardBottom": 542.453125
+    },
+    "end": {
+     "camera": 1,
+     "sand": "gone",
+     "p": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "layout": [
+      320,
+      320
+     ],
+     "loaded": true,
+     "photosize": [
+      282,
+      375
+     ],
+     "mask": true,
+     "cardBottom": 542.453125
+    },
+    "reverse": {
+     "camera": 0,
+     "sand": "whole",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      320,
+      320
+     ],
+     "loaded": true,
+     "photosize": [
+      282,
+      375
+     ],
+     "mask": true,
+     "cardBottom": 542.453125
+    }
+   }
+  },
+  {
+   "mode": "landscape",
+   "viewport": [
+    844,
+    390
+   ],
+   "originalFirstPixelMatch": true,
+   "reversePixelMatch": true,
+   "cameraFrozen": true,
+   "networkOutsideDemo": 0,
+   "states": {
+    "start": {
+     "camera": 0,
+     "sand": "whole",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      844,
+      844
+     ],
+     "loaded": true,
+     "photosize": [
+      316,
+      421
+     ],
+     "mask": true,
+     "cardBottom": 380
+    },
+    "hold": {
+     "camera": 1,
+     "sand": "gone",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      844,
+      844
+     ],
+     "loaded": true,
+     "photosize": [
+      316,
+      421
+     ],
+     "mask": true,
+     "cardBottom": 380
+    },
+    "intro": {
+     "camera": 1,
+     "sand": "gone",
+     "p": [
+      1,
+      1,
+      0.82342,
+      0,
+      0
+     ],
+     "layout": [
+      844,
+      844
+     ],
+     "loaded": true,
+     "photosize": [
+      316,
+      421
+     ],
+     "mask": true,
+     "cardBottom": 380
+    },
+    "end": {
+     "camera": 1,
+     "sand": "gone",
+     "p": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "layout": [
+      844,
+      844
+     ],
+     "loaded": true,
+     "photosize": [
+      316,
+      421
+     ],
+     "mask": true,
+     "cardBottom": 380
+    },
+    "reverse": {
+     "camera": 0,
+     "sand": "whole",
+     "p": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "layout": [
+      844,
+      844
+     ],
+     "loaded": true,
+     "photosize": [
+      316,
+      421
+     ],
+     "mask": true,
+     "cardBottom": 380
+    }
+   }
+  }
+ ]
+}
