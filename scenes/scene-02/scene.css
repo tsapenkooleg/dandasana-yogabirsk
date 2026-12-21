@@ -112,3 +112,23 @@
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
  .s2-intro,.s2-detail{background:rgba(248,251,243,.85)}
 }
+
+/* The card box still owns spacing and scroll; only its optical surface is drawn again. */
+.s2-opt-defs{position:absolute;inset:0;width:0;height:0;overflow:hidden;pointer-events:none}
+.s2-intro.s2-faceted,.s2-detail.s2-faceted{
+ position:relative;z-index:0;background:none;border-color:transparent;box-shadow:none;
+ -webkit-backdrop-filter:none;backdrop-filter:none
+}
+.s2-optics{position:absolute;display:block;left:-1px;top:-1px;width:var(--plate-width);height:var(--plate-height);z-index:-1;pointer-events:none}
+.s2-bevel,.s2-face,.s2-frost,.s2-trim{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.s2-bevel{background:linear-gradient(142deg,rgba(251,224,180,.14),rgba(199,230,241,.07) 49%,rgba(173,203,219,.09));backdrop-filter:blur(2px)}
+.s2-face{background:linear-gradient(125deg,rgba(210,232,238,.27),rgba(250,247,227,.30) 40%,rgba(223,233,219,.30) 67%,rgba(248,222,188,.34));backdrop-filter:blur(6px) saturate(.93) contrast(.92) brightness(1.055)}
+.s2-frost{background:radial-gradient(ellipse at 36% 60%,rgba(252,240,211,.17),rgba(236,248,240,.07) 55%,transparent 77%);
+ backdrop-filter:blur(12px);mask-image:radial-gradient(ellipse at 41% 62%,#000 0%,rgba(0,0,0,.4) 57%,transparent 81%)}
+.s2-trim{overflow:visible}
+@media(max-width:600px) and (max-aspect-ratio:11/10),(max-height:470px){
+ .s2-face{background:linear-gradient(128deg,rgba(239,244,229,.72),rgba(228,239,226,.58) 48%,rgba(237,226,201,.53))}
+}
+@media(max-width:360px) and (max-aspect-ratio:11/10){
+ .s2-intro .s2-face{background:linear-gradient(128deg,rgba(239,244,229,.79),rgba(228,239,226,.65) 48%,rgba(237,226,201,.56))}
+}

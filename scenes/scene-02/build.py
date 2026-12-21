@@ -12,7 +12,7 @@ s=s.replace('ДандАсана · Этюд погружения R3','ДандА
 s=re.sub(r'\b(src|href)="(?!data:)([^"]+)"',r'\1="../scene-01/\2"',s)
 s=s.replace('<main id="journey"','<link rel="stylesheet" href="scene.css">\n<main id="journey"')
 s=s.replace('</main>','</main>\n'+(here/'shell.html').read_text())
-s=s.replace('</html>','<script src="scene.js"></script>\n</html>')
+s=s.replace('</html>','<script src="scene.js"></script>\n<script src="glass.js"></script>\n</html>')
 if a.offline:
     def css(m):
         path=here/m[1];t=path.read_text();t=re.sub(r'url\("([^"]+)"\)',lambda m:'url("'+uri(path.parent/m[1])+'")',t);return '<style>'+t+'</style>'
