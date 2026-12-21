@@ -1,0 +1,136 @@
+{
+  "chrome": "159.0.8154.107",
+  "page_errors": [],
+  "cases": [
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "wide_css": true,
+      "uncovered_plant_pixels": 41501,
+      "remaining_plant_overlap_pixels": 0,
+      "portrait_overlap_end_pixels": 0,
+      "portrait_overlap_mid_reveal_pixels": 0,
+      "mobile_or_narrow_pixel_match": false,
+      "return_pixel_match": true
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "wide_css": true,
+      "uncovered_plant_pixels": 20327,
+      "remaining_plant_overlap_pixels": 0,
+      "portrait_overlap_end_pixels": 0,
+      "portrait_overlap_mid_reveal_pixels": 0,
+      "mobile_or_narrow_pixel_match": false,
+      "return_pixel_match": true
+    },
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "wide_css": true,
+      "uncovered_plant_pixels": 21574,
+      "remaining_plant_overlap_pixels": 0,
+      "portrait_overlap_end_pixels": 0,
+      "portrait_overlap_mid_reveal_pixels": 0,
+      "mobile_or_narrow_pixel_match": false,
+      "return_pixel_match": true
+    },
+    {
+      "viewport": [
+        1100,
+        640
+      ],
+      "wide_css": true,
+      "uncovered_plant_pixels": 13373,
+      "remaining_plant_overlap_pixels": 0,
+      "portrait_overlap_end_pixels": 0,
+      "portrait_overlap_mid_reveal_pixels": 0,
+      "mobile_or_narrow_pixel_match": false,
+      "return_pixel_match": true
+    },
+    {
+      "viewport": [
+        1100,
+        900
+      ],
+      "wide_css": true,
+      "uncovered_plant_pixels": 9,
+      "remaining_plant_overlap_pixels": 0,
+      "portrait_overlap_end_pixels": 0,
+      "portrait_overlap_mid_reveal_pixels": 0,
+      "mobile_or_narrow_pixel_match": false,
+      "return_pixel_match": true
+    },
+    {
+      "viewport": [
+        1099,
+        640
+      ],
+      "wide_css": false,
+      "uncovered_plant_pixels": null,
+      "remaining_plant_overlap_pixels": null,
+      "portrait_overlap_end_pixels": null,
+      "portrait_overlap_mid_reveal_pixels": null,
+      "mobile_or_narrow_pixel_match": true,
+      "return_pixel_match": true
+    },
+    {
+      "viewport": [
+        1200,
+        1001
+      ],
+      "wide_css": false,
+      "uncovered_plant_pixels": null,
+      "remaining_plant_overlap_pixels": null,
+      "portrait_overlap_end_pixels": null,
+      "portrait_overlap_mid_reveal_pixels": null,
+      "mobile_or_narrow_pixel_match": true,
+      "return_pixel_match": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "wide_css": false,
+      "uncovered_plant_pixels": null,
+      "remaining_plant_overlap_pixels": null,
+      "portrait_overlap_end_pixels": null,
+      "portrait_overlap_mid_reveal_pixels": null,
+      "mobile_or_narrow_pixel_match": true,
+      "return_pixel_match": true
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "wide_css": false,
+      "uncovered_plant_pixels": null,
+      "remaining_plant_overlap_pixels": null,
+      "portrait_overlap_end_pixels": null,
+      "portrait_overlap_mid_reveal_pixels": null,
+      "mobile_or_narrow_pixel_match": true,
+      "return_pixel_match": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "wide_css": false,
+      "uncovered_plant_pixels": null,
+      "remaining_plant_overlap_pixels": null,
+      "portrait_overlap_end_pixels": null,
+      "portrait_overlap_mid_reveal_pixels": null,
+      "mobile_or_narrow_pixel_match": true,
+      "return_pixel_match": true
+    }
+  ]
+}

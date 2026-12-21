@@ -74,3 +74,16 @@
  .s2-details{margin-top:4px;gap:5px}.s2-detail{padding:5px 11px}.s2-detail h3{font-size:17px;margin:2px 0}.s2-detail small{font-size:7px}.s2-detail p{font-size:9px}
 }
 @media(prefers-reduced-motion:reduce){#room{position:fixed}html.s2-reduced-next #name{visibility:hidden}.s2-photo,.s2-header,.s2-intro,.s2-detail{transform:none!important}}
+
+/* The desktop cards occupy the open window left of Ramilya, not the plant.
+   Reserve a vertical gap above her shoulder throughout the existing reveal. */
+@media(min-width:1100px) and (min-height:640px) and (min-aspect-ratio:6/5){
+ .s2-copy{left:min(45%,calc(100% - 75svh));top:auto;bottom:44%;transform:translateX(-50%);width:clamp(328px,26vw,410px)}
+ .s2-intro{padding:clamp(16px,2.35svh,26px) 30px;border-radius:19px}
+ .s2-intro h2{font-size:clamp(49px,6.2svh,70px);margin:9px 0 5px}
+ .s2-rule{margin:clamp(10px,1.7svh,18px) 0 clamp(9px,1.5svh,16px)}
+ .s2-quote{font-size:clamp(26px,3.3svh,36px)}
+ .s2-details{gap:8px;margin-top:8px}
+ .s2-detail{padding:clamp(8px,1.45svh,16px) 16px;border-radius:13px}
+ .s2-detail h3{font-size:clamp(19px,1.5vw,24px);margin:5px 0 3px}
+}
