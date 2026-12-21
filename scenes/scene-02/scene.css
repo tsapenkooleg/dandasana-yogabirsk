@@ -87,3 +87,28 @@
  .s2-detail{padding:clamp(8px,1.45svh,16px) 16px;border-radius:13px}
  .s2-detail h3{font-size:clamp(19px,1.5vw,24px);margin:5px 0 3px}
 }
+
+/* R3: sample the real room behind the cards. The header keeps its original finish. */
+.s2-intro,.s2-detail{
+ --ink:#13241a;--muted:#263629;--hair:rgba(34,66,46,.32);
+ color:var(--ink);
+ background:linear-gradient(128deg,rgba(255,255,248,.69),rgba(248,254,248,.48) 47%,rgba(240,249,244,.40));
+ border-color:rgba(255,255,250,.89) rgba(249,255,250,.52) rgba(238,252,242,.44) rgba(255,255,250,.72);
+ box-shadow:0 12px 29px -24px rgba(31,39,29,.55),inset 0 1px rgba(255,255,255,.38);
+ -webkit-backdrop-filter:blur(9px) saturate(.83) contrast(.90) brightness(1.16);
+ backdrop-filter:blur(9px) saturate(.83) contrast(.90) brightness(1.16)
+}
+.s2-quote em,.s2-detail small span{color:#26382a}
+@media(max-width:600px) and (max-aspect-ratio:11/10){
+ .s2-intro,.s2-detail{background:linear-gradient(128deg,rgba(255,255,248,.74),rgba(248,254,248,.61) 48%,rgba(240,249,244,.50))}
+}
+@media(min-width:1100px) and (min-height:640px) and (min-aspect-ratio:6/5){
+ .s2-intro,.s2-detail{
+  background:linear-gradient(128deg,rgba(255,255,248,.48),rgba(248,254,248,.31) 47%,rgba(240,249,244,.25));
+  -webkit-backdrop-filter:blur(9px) saturate(.88) contrast(.94) brightness(1.055);
+  backdrop-filter:blur(9px) saturate(.88) contrast(.94) brightness(1.055)
+ }
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+ .s2-intro,.s2-detail{background:rgba(248,251,243,.85)}
+}

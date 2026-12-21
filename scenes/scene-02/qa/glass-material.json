@@ -1,0 +1,647 @@
+{
+  "chrome": "159.0.8154.107",
+  "results": [
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "iframe": false,
+      "window_and_layout_pixel_regressions": false,
+      "contrast_min": 6.54,
+      "contrast": [
+        [
+          "ЗНАКОМСТВО",
+          13.88
+        ],
+        [
+          "Рамиля",
+          13.59
+        ],
+        [
+          "Преподаватель студии «ДандАсана»",
+          10.7
+        ],
+        [
+          "Движение к себе.\nВ своём ритме.",
+          13.76
+        ],
+        [
+          "Движение к себе.\nВ своём ритме.",
+          13.85
+        ],
+        [
+          "Движение к себе.\nВ своём ритме.",
+          13.85
+        ],
+        [
+          "В своём ритме.",
+          10.66
+        ],
+        [
+          "01 / МАКЕТ",
+          14.39
+        ],
+        [
+          "01 / МАКЕТ",
+          14.52
+        ],
+        [
+          "01 / МАКЕТ",
+          14.52
+        ],
+        [
+          "01 / МАКЕТ",
+          14.09
+        ],
+        [
+          "/ ",
+          11.11
+        ],
+        [
+          "Практика",
+          12.04
+        ],
+        [
+          "Текст уточняется.",
+          6.54
+        ],
+        [
+          "02 / МАКЕТ",
+          14.08
+        ],
+        [
+          "02 / МАКЕТ",
+          14.02
+        ],
+        [
+          "02 / МАКЕТ",
+          14.02
+        ],
+        [
+          "02 / МАКЕТ",
+          13.83
+        ],
+        [
+          "/ ",
+          10.8
+        ],
+        [
+          "Философия йоги",
+          12.93
+        ],
+        [
+          "Текст уточняется.",
+          9.16
+        ]
+      ],
+      "material": [
+        {
+          "natural_backdrop_response_rgb": 67.85,
+          "high_freq_without_filter": 0.704,
+          "high_freq_with_filter": 0.678
+        },
+        {
+          "natural_backdrop_response_rgb": 60.17,
+          "high_freq_without_filter": 1.058,
+          "high_freq_with_filter": 0.325
+        },
+        {
+          "natural_backdrop_response_rgb": 63.45,
+          "high_freq_without_filter": 0.777,
+          "high_freq_with_filter": 0.323
+        }
+      ],
+      "internet_requests": 0,
+      "page_errors": [],
+      "reverse_pixel_match": true
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "iframe": true,
+      "window_and_layout_pixel_regressions": false,
+      "contrast_min": 6.62,
+      "contrast": [
+        [
+          "ЗНАКОМСТВО",
+          13.7
+        ],
+        [
+          "Рамиля",
+          13.59
+        ],
+        [
+          "Преподаватель студии «ДандАсана»",
+          10.62
+        ],
+        [
+          "Движение к себе.\nВ своём ритме.",
+          13.85
+        ],
+        [
+          "Движение к себе.\nВ своём ритме.",
+          13.85
+        ],
+        [
+          "Движение к себе.\nВ своём ритме.",
+          13.85
+        ],
+        [
+          "В своём ритме.",
+          10.66
+        ],
+        [
+          "01 / МАКЕТ",
+          14.6
+        ],
+        [
+          "01 / МАКЕТ",
+          14.72
+        ],
+        [
+          "01 / МАКЕТ",
+          14.72
+        ],
+        [
+          "01 / МАКЕТ",
+          14.15
+        ],
+        [
+          "/ ",
+          11.33
+        ],
+        [
+          "Практика",
+          11.82
+        ],
+        [
+          "Текст уточняется.",
+          6.62
+        ],
+        [
+          "02 / МАКЕТ",
+          14.09
+        ],
+        [
+          "02 / МАКЕТ",
+          14.09
+        ],
+        [
+          "02 / МАКЕТ",
+          14.09
+        ],
+        [
+          "02 / МАКЕТ",
+          13.78
+        ],
+        [
+          "/ ",
+          10.85
+        ],
+        [
+          "Философия йоги",
+          12.93
+        ],
+        [
+          "Текст уточняется.",
+          8.98
+        ]
+      ],
+      "material": [
+        {
+          "natural_backdrop_response_rgb": 67.65,
+          "high_freq_without_filter": 0.783,
+          "high_freq_with_filter": 0.747
+        },
+        {
+          "natural_backdrop_response_rgb": 61.11,
+          "high_freq_without_filter": 1.232,
+          "high_freq_with_filter": 0.333
+        },
+        {
+          "natural_backdrop_response_rgb": 63.7,
+          "high_freq_without_filter": 0.869,
+          "high_freq_with_filter": 0.332
+        }
+      ],
+      "internet_requests": 0,
+      "page_errors": [],
+      "reverse_pixel_match": true
+    },
+    {
+      "viewport": [
+        1100,
+        900
+      ],
+      "iframe": false,
+      "window_and_layout_pixel_regressions": false,
+      "contrast_min": 6.62,
+      "contrast": [
+        [
+          "ЗНАКОМСТВО",
+          13.74
+        ],
+        [
+          "Рамиля",
+          13.74
+        ],
+        [
+          "Преподаватель студии «ДандАсана»",
+          10.66
+        ],
+        [
+          "Движение к себе.\nВ своём ритме.",
+          13.77
+        ],
+        [
+          "Движение к себе.\nВ своём ритме.",
+          13.89
+        ],
+        [
+          "Движение к себе.\nВ своём ритме.",
+          13.89
+        ],
+        [
+          "В своём ритме.",
+          10.69
+        ],
+        [
+          "01 / МАКЕТ",
+          14.88
+        ],
+        [
+          "01 / МАКЕТ",
+          14.81
+        ],
+        [
+          "01 / МАКЕТ",
+          14.81
+        ],
+        [
+          "01 / МАКЕТ",
+          14.05
+        ],
+        [
+          "/ ",
+          11.31
+        ],
+        [
+          "Практика",
+          11.22
+        ],
+        [
+          "Текст уточняется.",
+          6.62
+        ],
+        [
+          "02 / МАКЕТ",
+          14.04
+        ],
+        [
+          "02 / МАКЕТ",
+          14.03
+        ],
+        [
+          "02 / МАКЕТ",
+          14.03
+        ],
+        [
+          "02 / МАКЕТ",
+          13.76
+        ],
+        [
+          "/ ",
+          10.8
+        ],
+        [
+          "Философия йоги",
+          13.06
+        ],
+        [
+          "Текст уточняется.",
+          8.78
+        ]
+      ],
+      "material": [
+        {
+          "natural_backdrop_response_rgb": 68.32,
+          "high_freq_without_filter": 0.802,
+          "high_freq_with_filter": 0.765
+        },
+        {
+          "natural_backdrop_response_rgb": 60.42,
+          "high_freq_without_filter": 1.258,
+          "high_freq_with_filter": 0.333
+        },
+        {
+          "natural_backdrop_response_rgb": 63.62,
+          "high_freq_without_filter": 0.963,
+          "high_freq_with_filter": 0.345
+        }
+      ],
+      "internet_requests": 0,
+      "page_errors": [],
+      "reverse_pixel_match": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "iframe": true,
+      "window_and_layout_pixel_regressions": false,
+      "contrast_min": 7.62,
+      "contrast": [
+        [
+          "ЗНАКОМСТВО",
+          8.96
+        ],
+        [
+          "Рамиля",
+          8.54
+        ],
+        [
+          "Преподаватель студии «ДандАсана»",
+          8.5
+        ],
+        [
+          "Движение к себе.\nВ своём ритме.",
+          11.86
+        ],
+        [
+          "Движение к себе.\nВ своём ритме.",
+          9.89
+        ],
+        [
+          "Движение к себе.\nВ своём ритме.",
+          9.89
+        ],
+        [
+          "В своём ритме.",
+          7.62
+        ],
+        [
+          "01 / МАКЕТ",
+          15.9
+        ],
+        [
+          "01 / МАКЕТ",
+          15.02
+        ],
+        [
+          "/ ",
+          11.97
+        ],
+        [
+          "Практика",
+          13.86
+        ],
+        [
+          "Текст уточняется.",
+          9.78
+        ],
+        [
+          "02 / МАКЕТ",
+          13.4
+        ],
+        [
+          "02 / МАКЕТ",
+          11.96
+        ],
+        [
+          "/ ",
+          10.15
+        ],
+        [
+          "Философия йоги",
+          10.5
+        ],
+        [
+          "Текст уточняется.",
+          8.49
+        ]
+      ],
+      "material": [
+        {
+          "natural_backdrop_response_rgb": 21.76,
+          "high_freq_without_filter": 3.082,
+          "high_freq_with_filter": 0.815
+        },
+        {
+          "natural_backdrop_response_rgb": 34.14,
+          "high_freq_without_filter": 0.786,
+          "high_freq_with_filter": 0.348
+        },
+        {
+          "natural_backdrop_response_rgb": 26.52,
+          "high_freq_without_filter": 0.746,
+          "high_freq_with_filter": 0.333
+        }
+      ],
+      "internet_requests": 0,
+      "page_errors": [],
+      "reverse_pixel_match": true
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "iframe": false,
+      "window_and_layout_pixel_regressions": false,
+      "contrast_min": 6.01,
+      "contrast": [
+        [
+          "ЗНАКОМСТВО",
+          7.48
+        ],
+        [
+          "Рамиля",
+          7.82
+        ],
+        [
+          "Преподаватель студии «ДандАсана»",
+          6.01
+        ],
+        [
+          "Движение к себе.\nВ своём ритме.",
+          8.88
+        ],
+        [
+          "Движение к себе.\nВ своём ритме.",
+          12.28
+        ],
+        [
+          "Движение к себе.\nВ своём ритме.",
+          12.28
+        ],
+        [
+          "В своём ритме.",
+          9.39
+        ],
+        [
+          "01 / МАКЕТ",
+          15.39
+        ],
+        [
+          "01 / МАКЕТ",
+          14.39
+        ],
+        [
+          "/ ",
+          11.92
+        ],
+        [
+          "Практика",
+          14.13
+        ],
+        [
+          "Текст уточняется.",
+          9.89
+        ],
+        [
+          "02 / МАКЕТ",
+          13.29
+        ],
+        [
+          "02 / МАКЕТ",
+          13.05
+        ],
+        [
+          "/ ",
+          10.22
+        ],
+        [
+          "Философия йоги",
+          11.26
+        ],
+        [
+          "Текст уточняется.",
+          7.94
+        ]
+      ],
+      "material": [
+        {
+          "natural_backdrop_response_rgb": 17.34,
+          "high_freq_without_filter": 2.939,
+          "high_freq_with_filter": 0.835
+        },
+        {
+          "natural_backdrop_response_rgb": 34.2,
+          "high_freq_without_filter": 1.231,
+          "high_freq_with_filter": 0.389
+        },
+        {
+          "natural_backdrop_response_rgb": 28.27,
+          "high_freq_without_filter": 1.241,
+          "high_freq_with_filter": 0.35
+        }
+      ],
+      "internet_requests": 0,
+      "page_errors": [],
+      "reverse_pixel_match": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "iframe": false,
+      "window_and_layout_pixel_regressions": false,
+      "contrast_min": 6.22,
+      "contrast": [
+        [
+          "ЗНАКОМСТВО",
+          8.77
+        ],
+        [
+          "Рамиля",
+          8.47
+        ],
+        [
+          "Преподаватель студии «ДандАсана»",
+          6.57
+        ],
+        [
+          "Движение к себе. В своём ритме.",
+          7.79
+        ],
+        [
+          "Движение к себе. В своём ритме.",
+          8.08
+        ],
+        [
+          "Движение к себе. В своём ритме.",
+          8.08
+        ],
+        [
+          "В своём ритме.",
+          6.22
+        ],
+        [
+          "01 / МАКЕТ",
+          10.73
+        ],
+        [
+          "01 / МАКЕТ",
+          8.15
+        ],
+        [
+          "/ ",
+          7.39
+        ],
+        [
+          "Практика",
+          8.78
+        ],
+        [
+          "Текст уточняется.",
+          7.19
+        ],
+        [
+          "02 / МАКЕТ",
+          13.6
+        ],
+        [
+          "02 / МАКЕТ",
+          13.15
+        ],
+        [
+          "/ ",
+          10.5
+        ],
+        [
+          "Философия йоги",
+          9.23
+        ],
+        [
+          "Текст уточняется.",
+          8.87
+        ]
+      ],
+      "material": [
+        {
+          "natural_backdrop_response_rgb": 29.95,
+          "high_freq_without_filter": 4.86,
+          "high_freq_with_filter": 1.174
+        },
+        {
+          "natural_backdrop_response_rgb": 35.13,
+          "high_freq_without_filter": 3.928,
+          "high_freq_with_filter": 0.381
+        },
+        {
+          "natural_backdrop_response_rgb": 33.38,
+          "high_freq_without_filter": 6.242,
+          "high_freq_with_filter": 0.38
+        }
+      ],
+      "internet_requests": 0,
+      "page_errors": [],
+      "reverse_pixel_match": true
+    }
+  ]
+}
