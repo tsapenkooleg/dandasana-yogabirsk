@@ -8,6 +8,7 @@ def uri(m,b):return 'data:'+m+';base64,'+base64.b64encode(b).decode('ascii')
 s=(here/'index.html').read_text();css=(here/'scene.css').read_text()
 for path in ('../scene-01/assets/r3/still.webp','art/view.webp'):
  css=css.replace(path,uri('image/webp',(here/path).read_bytes()))
+s=s.replace('<link rel="stylesheet" href="refinement.css">','<style>'+(here/'refinement.css').read_text()+'</style>').replace('<script src="optics.js"></script>','<script>'+(here/'optics.js').read_text()+'</script>')
 s=s.replace('<link rel="stylesheet" href="scene.css">','<style>'+css+'</style>').replace('<script src="scene.js"></script>','<script>'+(here/'scene.js').read_text()+'</script>')
 boxes=((82,325,568,650),(610,323,1081,648),(1123,327,1595,650))
 if a.reference:

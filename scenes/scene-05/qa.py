@@ -2,7 +2,7 @@ from pathlib import Path
 import sys,json,subprocess,hashlib
 from playwright.sync_api import sync_playwright
 from PIL import Image,ImageDraw,ImageFont,ImageOps
-root=Path(__file__).resolve().parent;out=Path(sys.argv[1]).resolve();priv=out/'DandAsana-026.html'
+root=Path(__file__).resolve().parent;out=Path(sys.argv[1]).resolve();priv=out/'DandAsana-028.html'
 exe=Path(sys.argv[2]).resolve()
 files={'public':root/'index.html','private':priv}
 stats={'browser':subprocess.check_output([str(exe),'--version']).decode().strip(),'errors':[],'network':[],'checks':[]}
@@ -13,6 +13,7 @@ with sync_playwright() as pw:
   p=context.new_page();p.on('pageerror',lambda e: stats['errors'].append(str(e)));p.on('request',lambda r:stats['network'].append(r.url) if r.url.startswith(('http:','https:')) else None)
   p.goto(files[mode].as_uri(),wait_until='load')
   p.wait_for_function("Array.from(document.images).every(x=>x.complete && x.naturalWidth>0)")
+  p.wait_for_timeout(780)
   check={'file':mode,'size':[w,h]}
   p.screenshot(path=out/f'{mode}-{w}.png')
   check['overflow']=p.evaluate('document.documentElement.scrollWidth - innerWidth')
@@ -48,11 +49,11 @@ with sync_playwright() as pw:
   stats['checks'].append(check);context.close()
  b.close()
 assert not stats['errors'] and not stats['network'],stats
-(out/'QA-026.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2))
+(out/'QA-028.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2))
 font='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
 def t(draw,at,s,n=19):draw.text(at,s,font=ImageFont.truetype(font,n),fill='#26392d')
 sheet=Image.new('RGB',(1500,1308),'#efecdf');draw=ImageDraw.Draw(sheet);t(draw,(35,24),'ДандАсана  /  05    Практика',34);t(draw,(37,78),'Три направления и раскрытие полотна · автономное демо для художественной приёмки',19)
 for pic,xy,dim,title in [('private-1440.png',(32,151),(935,585),'01     В зале'),('open-1440.png',(32,767),(800,500),'02     Полотно раскрыто'),('private-390.png',(995,151),(265,574),'03     Телефон'),('open-390.png',(1010,766),(222,480),'04     Раскрытие')]:
  im=Image.open(out/pic).convert('RGB');im.thumbnail(dim);sheet.paste(im,xy);t(draw,(xy[0],xy[1]-27),title,17)
-sheet.save(out/'DandAsana-026-Frames.jpg',quality=88,optimize=True)
+sheet.save(out/'DandAsana-028-Frames.jpg',quality=88,optimize=True)
 print(json.dumps(stats,ensure_ascii=False))
