@@ -1,0 +1,245 @@
+{
+  "browser": "Google Chrome for Testing 159.0.8154.107",
+  "tests": [
+    {
+      "view": "private",
+      "px": [
+        1440,
+        900
+      ],
+      "reduced": false,
+      "frames": [
+        [
+          "start",
+          801
+        ],
+        [
+          "movement",
+          1593
+        ],
+        [
+          "pause",
+          2385
+        ],
+        [
+          "family",
+          3033
+        ],
+        [
+          "tea",
+          3825
+        ],
+        [
+          "final",
+          4707
+        ]
+      ],
+      "off": 0,
+      "externalLinks": 0,
+      "slots": 5,
+      "glass": 3,
+      "bad": [],
+      "return_frame_identical": true
+    },
+    {
+      "view": "private",
+      "px": [
+        390,
+        844
+      ],
+      "reduced": false,
+      "frames": [
+        [
+          "start",
+          702
+        ],
+        [
+          "movement",
+          1379
+        ],
+        [
+          "pause",
+          2055
+        ],
+        [
+          "family",
+          2615
+        ],
+        [
+          "tea",
+          3291
+        ],
+        [
+          "final",
+          3917
+        ]
+      ],
+      "off": 0,
+      "externalLinks": 0,
+      "slots": 5,
+      "glass": 3,
+      "bad": [],
+      "return_frame_identical": true
+    },
+    {
+      "view": "private",
+      "px": [
+        320,
+        568
+      ],
+      "reduced": true,
+      "frames": [
+        [
+          "start",
+          678
+        ],
+        [
+          "movement",
+          1307
+        ],
+        [
+          "pause",
+          1971
+        ],
+        [
+          "family",
+          2531
+        ],
+        [
+          "tea",
+          3239
+        ],
+        [
+          "final",
+          3826
+        ]
+      ],
+      "off": 0,
+      "externalLinks": 0,
+      "slots": 5,
+      "glass": 3,
+      "bad": []
+    },
+    {
+      "view": "private",
+      "px": [
+        844,
+        390
+      ],
+      "reduced": true,
+      "frames": [
+        [
+          "start",
+          465
+        ],
+        [
+          "movement",
+          944
+        ],
+        [
+          "pause",
+          1421
+        ],
+        [
+          "family",
+          1951
+        ],
+        [
+          "tea",
+          2474
+        ],
+        [
+          "final",
+          3051
+        ]
+      ],
+      "off": 0,
+      "externalLinks": 0,
+      "slots": 5,
+      "glass": 3,
+      "bad": []
+    },
+    {
+      "view": "public",
+      "px": [
+        1440,
+        900
+      ],
+      "reduced": false,
+      "frames": [
+        [
+          "start",
+          801
+        ],
+        [
+          "movement",
+          1593
+        ],
+        [
+          "pause",
+          2385
+        ],
+        [
+          "family",
+          3033
+        ],
+        [
+          "tea",
+          3825
+        ],
+        [
+          "final",
+          4707
+        ]
+      ],
+      "off": 0,
+      "externalLinks": 0,
+      "slots": 5,
+      "glass": 3,
+      "bad": [],
+      "return_frame_identical": true
+    },
+    {
+      "view": "public",
+      "px": [
+        390,
+        844
+      ],
+      "reduced": false,
+      "frames": [
+        [
+          "start",
+          702
+        ],
+        [
+          "movement",
+          1379
+        ],
+        [
+          "pause",
+          2055
+        ],
+        [
+          "family",
+          2615
+        ],
+        [
+          "tea",
+          3291
+        ],
+        [
+          "final",
+          3917
+        ]
+      ],
+      "off": 0,
+      "externalLinks": 0,
+      "slots": 5,
+      "glass": 3,
+      "bad": [],
+      "return_frame_identical": true
+    }
+  ],
+  "errors": [],
+  "network": []
+}
