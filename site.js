@@ -1,0 +1,20 @@
+(()=>{'use strict';const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s)),bar=$('#sitebar'),menu=$('#toplinks'),toggle=$('.toggle'),journey=$('#journey'),room=$('#room'),teacher=$('#teacher'),field=$('#philosophy'),rm=matchMedia('(prefers-reduced-motion:reduce)');const mobile=matchMedia('(max-width:840px)');const clamp=x=>Math.min(1,Math.max(0,x));let pending=0;function closeMenu(){toggle.setAttribute('aria-expanded','false');menu.removeAttribute('data-open')}toggle.onclick=()=>{const opened=toggle.getAttribute('aria-expanded')==='true';if(opened)closeMenu();else{toggle.setAttribute('aria-expanded','true');menu.setAttribute('data-open','')}};menu.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(menu.hasAttribute('data-open')){closeMenu();toggle.focus()}else{const d=document.activeElement?.closest('details[open]');if(d){d.open=false;d.querySelector('summary')?.focus({preventScroll:true})}}}});document.addEventListener('click',e=>{if(!bar.contains(e.target))closeMenu()});mobile.addEventListener('change',closeMenu);
+let topnav=$$('#toplinks a[href^="#"]');function paint(){pending=0;const h=room.clientHeight||innerHeight,top=teacher.getBoundingClientRect().top,phi=field.getBoundingClientRect().top;const animate=!rm.matches&&document.documentElement.classList.contains('motion');
+// Cinematic opacity tracks, sampled from native document scroll (no wheel handler).
+// Keep the relative phases and the CSS spacer ranges together on every viewport.
+const range=(x,a,b)=>Math.max(a,Math.min(b,x));
+const fade=(x,a,b)=>{let n=clamp((x-a)/(b-a));return n*n*(3-2*n)};
+const distance=range(h*1.15,900,1250), progress=clamp(-top/distance);
+const show=animate?-top>range(h*.23,160,240)*.12:top<h-8;
+bar.inert=!show;bar.toggleAttribute('data-live',show);if(!show)closeMenu();
+const frame=teacher.firstElementChild,tail=Math.max(0,frame.offsetHeight-h);
+const cross=range(h*1.4,1110,1490), t=clamp(-phi/cross);
+const alpha=(start,end,leave,gone)=>animate?(fade(progress,start,end)*(1-fade(t,leave,gone))).toFixed(5):'1';
+teacher.style.setProperty('--teacher-alpha',alpha(0,.84,.14,.81));
+teacher.style.setProperty('--notes-alpha',alpha(.12,.95,.07,.70));
+teacher.style.setProperty('--minis-alpha',alpha(.22,1,0,.64));
+teacher.style.setProperty('--teacher-pin-top',(-Math.min(tail,Math.max(0,-top-distance-360)))+'px');
+field.style.setProperty('--ph-alpha',animate?fade(t,.57,1).toFixed(5):'1');
+let best;for(const a of topnav){const s=$(a.hash);if(s&&(!animate||s!==field||t>.7)&&s.getBoundingClientRect().top<=Math.min(innerHeight*.42,200)&&(!best||s.getBoundingClientRect().top>=best[1]))best=[a,s.getBoundingClientRect().top]}for(const a of topnav){if(best&&a===best[0])a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')}}
+function request(){if(!pending)pending=requestAnimationFrame(paint)};new ResizeObserver(request).observe(journey);new MutationObserver(request).observe(room,{attributes:true,attributeFilter:['data-progress','data-ready']});for(const evt of ['scroll','resize','pageshow','hashchange'])window.addEventListener(evt,request,{passive:true});rm.addEventListener('change',request);request();if('IntersectionObserver'in window&&!rm.matches){const ob=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){ob.unobserve(e.target);e.target.dataset.enter='running';e.target.addEventListener('animationend',()=>delete e.target.dataset.enter,{once:true})}},{threshold:.16});$$('.pane').forEach(el=>ob.observe(el))}
+const mb=$('#mapbutton'),mp=$('#mapframe');mb.addEventListener('click',()=>{const was=mb.getAttribute('aria-expanded')==='true';mb.setAttribute('aria-expanded',String(!was));mp.hidden=was;mb.textContent=was?'Показать карту':'Скрыть карту';if(!was&&!mp.firstChild){const f=document.createElement('iframe');f.title='Карта: студия «ДандАсана», Бирск, улица Мира, 144';f.referrerPolicy='no-referrer';f.loading='lazy';f.src='https://yandex.ru/map-widget/v1/?ll=55.562183%2C55.415595&mode=search&oid=195192177890&ol=biz&z=16';mp.append(f)}})})();
